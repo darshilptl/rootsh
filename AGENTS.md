@@ -106,7 +106,20 @@ prompt ("start P13") and orients itself from the repository.
 result is the Results part of `docs/phases/NN-name.md`; every number is in
 `docs/report-tables.md`.
 
-**Next:** the demo-rehearsal phase (agreed 2026-11-24):
+**Next: the dissertation report (moved ahead of the rehearsal, 2026-11-24).**
+The author brings three inputs:
+1. the university's report format;
+2. their earlier report, to show how they write;
+3. the university's corrections to that earlier report, which must all be
+   applied in the new one.
+
+Keep those inputs outside the repo (`Development/report-inputs/`, never
+committed). Draft from `docs/phases/` and `docs/report-tables.md` only:
+- no hand-typed numbers;
+- no claims beyond the results docs;
+- the limits stated as written.
+
+**After the report:** the demo-rehearsal phase:
 - a scripted, repeatable viva demo in a throwaway project:
   - a benign edit is allowed;
   - a content-only delete is blocked by I2;
