@@ -102,7 +102,7 @@ Work runs **one session per phase**; a new session starts from a short
 prompt ("start P13") and orients itself from the repository.
 
 **Current state:** P0–P12 done, squash-merged on `main`, tagged
-`v0.0.0`–`v0.12.0`. Pushed up to v0.11.0; P12 not pushed yet. Each phase's
+`v0.0.0`–`v0.12.0`, all pushed (P12 pushed 2026-11-24). Each phase's
 result is the Results part of `docs/phases/NN-name.md`; every number is in
 `docs/report-tables.md`.
 
