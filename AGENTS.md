@@ -9,8 +9,8 @@ vendors' own security, on unmodified agents.
 ## Start here
 
 The plan lives in the author's notes, outside this repository:
-`~/Desktop/Obsidian/Rootsh/Rootsh Home.md`. Read that note, then its Rules
-note, then the card of the current phase. If the notes and this file disagree,
+`~/Desktop/Vs Project/Obsidian/Rootsh/Rootsh Home.md`. Read that note, then
+its Rules note, then the card of the current phase. If the notes and this file disagree,
 the notes win; fix this file. One session does one phase ("start PN").
 
 Part 1 is at tag `v0.12.0` and on branch `part-1`, checked out beside this
