@@ -1,13 +1,26 @@
 # Rootsh
 
-A defense layer for host-level coding agents (Claude Code, OpenCode) on
-Ubuntu. For every proposed action it checks whether the action stays within
-the authority the user granted, traces where each critical argument came
-from, and allows, asks, or blocks. Kernel enforcement runs underneath.
+Rootsh is a defense layer for coding agents. Before an agent acts, Rootsh
+decides whether the user authorized that action, and stops it when they did
+not.
 
-Status: **v0.12.0**, phases P0–P12 done.
+**Status:** Part 2 has just started, and nothing here is installable yet.
 
-- Docs index ("where is the answer"): `docs/README.md`
-- Every report number: `docs/report-tables.md` (`uv run python research/report_tables.py`)
-- Code: `src/rootsh/{analysis,decision,enforcement,research}`, ADR-0019
-- Checks: `uv run ruff check && uv run ruff format --check && uv run mypy && uv run pytest`
+- **Part 2 (this branch)** asks one question: does Rootsh add measurable
+  protection on top of the agents' own security, without modifying the
+  agents?
+- **Part 1** is finished: a working Python prototype for Claude Code and
+  OpenCode on Ubuntu, with every reported number. It is at tag
+  [`v0.12.0`](https://github.com/darshilptl/rootsh/tree/v0.12.0).
+
+| Read | For |
+|---|---|
+| [docs/threat-model.md](docs/threat-model.md) | what Rootsh defends against, and what it does not |
+| [docs/phases/](docs/phases/) | the design and results of each phase |
+| [AGENTS.md](AGENTS.md) | the working rules |
+
+## Licence
+
+Code is under [Apache-2.0](LICENSE). Datasets published by this project are
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This covers
+Part 2; Part 1 (`v0.12.0`) was published without a licence.

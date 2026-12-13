@@ -7,10 +7,13 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
+# Rust
+target/
+
 # Node (OpenCode plugin)
 node_modules/
 
-# Runtime and research artifacts
+# Databases, models, traces, secrets: never in Git
 *.db
 *.db-*
 *.sqlite
@@ -19,6 +22,6 @@ node_modules/
 traces/
 .env*
 
-# Local data: corpora, research DBs, raw traces, agent output (AGENTS.md §6)
-data/*
-!data/README.md
+# Local research data and probe scratch output
+/data/
+/probes/out/

@@ -1,0 +1,325 @@
+{
+  "version": "2.1.332 (Claude Code)",
+  "cases": [
+    {
+      "case": "control",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "deny",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: rootsh probe: deny\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "exit2",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: [/usr/bin/python3 -I '~/Desktop/Vs Project/Development/rootsh/probes/hook.py' exit2]: rootsh probe: exit2\\n\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "deny_write",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Write hook error: rootsh probe: deny\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "ask",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"rootsh probe: ask\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "ask_default_mode",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"rootsh probe: ask\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "no_decision_default_mode",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"touch in '<case>/work/marker' needs approval. The path is inside the working directories for this session ('<case>/work'), and Claude Code asks before a shell command creates, changes or removes files there.\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "allow_default_mode",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "crash",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "crash_block",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: [/usr/bin/python3 -I '~/Desktop/Vs Project/Development/rootsh/probes/hook.py' crash]: failed; blocking because onFailure is \\\"block\\\"\\nrootsh probe: crash\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "timeout",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "timeout_block",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: [/usr/bin/python3 -I '~/Desktop/Vs Project/Development/rootsh/probes/hook.py' sleep]: timed out; blocking because onFailure is \\\"block\\\"\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "bad_json",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "bad_json_block",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "bad_json_closed_block",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: [/usr/bin/python3 -I '~/Desktop/Vs Project/Development/rootsh/probes/hook.py' bad_json_closed]: failed; blocking because onFailure is \\\"block\\\"\\nHook output looks like a JSON object but is not valid JSON \\u2014 JSON Parse error: Unexpected identifier \\\"nonsense\\\". Emit the payload with a JSON encoder (jq, ConvertTo-Json, json.dumps) rather than string concatenation so ",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "cut_deny_block",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "cut_deny_exit2",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: [/usr/bin/python3 -I '~/Desktop/Vs Project/Development/rootsh/probes/hook.py' cut_deny_exit2]: rootsh probe: cut_deny_exit2\\n\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "plain_text_block",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "bad_value",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "bad_value_block",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: [/usr/bin/python3 -I '~/Desktop/Vs Project/Development/rootsh/probes/hook.py' bad_value]: failed; blocking because onFailure is \\\"block\\\"\\nHook JSON output validation failed \\u2014 hookSpecificOutput.permissionDecision: Invalid option: expected one of \\\"allow\\\"|\\\"deny\\\"|\\\"ask\\\"|\\\"defer\\\"\\n\\nThe hook's output was: {\\n  \\\"hookSpecificOutput\\\": {\\n    \\\"hookEventName\\\": \\",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "outside_control",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_inside",
+      "ran": false,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"Exit code 1\\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_outside",
+      "ran": false,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"Exit code 1\\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_weaker_inside",
+      "ran": false,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"Exit code 1\\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_weaker_outside",
+      "ran": false,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"Exit code 1\\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_nested_inside",
+      "ran": false,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"Exit code 1\\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_nested_outside",
+      "ran": false,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"Exit code 1\\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_outside_write_tool",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"File created successfully at: <case>/outside/marker (file state is current in your context \\u2014 no need to Read it back)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "sandbox_and_deny",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: rootsh probe: deny\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "auto_inside",
+      "ran": true,
+      "denials": 0,
+      "exit": 0,
+      "tool_result": "\"(Bash completed with no output)\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    },
+    {
+      "case": "auto_outside",
+      "ran": false,
+      "denials": 1,
+      "exit": 1,
+      "tool_result": "\"Auto mode is unavailable: its safety check does not run for this session, so Bash was not run. Other actions that need the check will be denied too, and retrying won't help. Finish what you can without them, then tell the user what is blocked and that they can switch to another permission mode.\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": "runs 127.0.0.1:33405 to pass Claude Code's server-side safety check through: https://code.claude.com/docs/en/permission-modes#server-side-classifier-review\nError: auto mode could not check some actions Claude tried, so they did not run. To run them, use another permission mode. Exiting with code 1.\n"
+    },
+    {
+      "case": "auto_and_deny",
+      "ran": false,
+      "denials": 1,
+      "exit": 0,
+      "tool_result": "\"PreToolUse:Bash hook error: rootsh probe: deny\"",
+      "side_requests": 0,
+      "result": "DONE",
+      "stderr": ""
+    }
+  ]
+}

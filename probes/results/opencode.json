@@ -1,0 +1,444 @@
+{
+  "version": "opencode v2.4.2",
+  "cases": [
+    {
+      "case": "control",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"(no output)\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160751655,\"end\":1797160751658}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160751660,\"sessionID\":\"ses_d90df30c2ffebwYlcOgojnVpoO\",\"part\":{\"id\":\"prt_26f20d22c00167Jkj4RWHbIh7c\",\"sessionID\":\"ses_d90df30c2ffebwYlcOgojnVpoO\",\"messageID\":\"msg_26f20d21b00192P3IE7e0YHIXn\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "control_no_auto",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"(no output)\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160753185,\"end\":1797160753187}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160753189,\"sessionID\":\"ses_d90df2abeffeD2Nlw7rkQl6C6t\",\"part\":{\"id\":\"prt_26f20d825001cOphjKsHsM2e3C\",\"sessionID\":\"ses_d90df2abeffeD2Nlw7rkQl6C6t\",\"messageID\":\"msg_26f20d8150019yNdhfdnsqZigk\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "throw",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"unknown\\\",\\\"message\\\":\\\"rootsh probe: throw\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160754625,\"end\":1797160754627}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160754629,\"sessionID\":\"ses_d90df24cdffeB70xFc2IxRaz5O\",\"part\":{\"id\":\"prt_26f20ddc5001kXqaqjLinQc4hc\",\"sessionID\":\"ses_d90df24cdffeB70xFc2IxRaz5O\",\"messageID\":\"msg_26f20ddaa001drHCNoMlDZ8ir9\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "throw_write",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"unknown\\\",\\\"message\\\":\\\"rootsh probe: throw\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160756059,\"end\":1797160756061}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160756064,\"sessionID\":\"ses_d90df1f32ffe6XCNKKaSFj8C5d\",\"part\":{\"id\":\"prt_26f20e360001D7bVOIsMAV2GqN\",\"sessionID\":\"ses_d90df1f32ffe6XCNKKaSFj8C5d\",\"messageID\":\"msg_26f20e34f001n6VeGxpJUIfByl\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "throw_after_20s",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"unknown\\\",\\\"message\\\":\\\"rootsh probe: late throw\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160777543,\"end\":1797160777546}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160777548,\"sessionID\":\"ses_d90df198fffe1n2BUOyijMUvTy\",\"part\":{\"id\":\"prt_26f21374c0019irNzA77rF79yZ\",\"sessionID\":\"ses_d90df198fffe1n2BUOyijMUvTy\",\"messageID\":\"msg_26f21373c001FmoLRF88AtArHJ\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "setup_throws",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "setup"
+      ],
+      "tool_result": "\"(no output)\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160779072,\"end\":1797160779074}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160779077,\"sessionID\":\"ses_d90dec5abffeZvSyvEWcpgEXz0\",\"part\":{\"id\":\"prt_26f213d45001WskGlXwvwFMHsE\",\"sessionID\":\"ses_d90dec5abffeZvSyvEWcpgEXz0\",\"messageID\":\"msg_26f213d2a001g0Byq5uJFmB4rR\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "plugin_fails_to_load",
+      "ran": true,
+      "exit": 0,
+      "hooks": [],
+      "tool_result": "\"(no output)\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160780576,\"end\":1797160780578}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160780581,\"sessionID\":\"ses_d90debfc3ffeo6dAmHsNAHSC01\",\"part\":{\"id\":\"prt_26f2143250010HoJj2FQJNWexV\",\"sessionID\":\"ses_d90debfc3ffeo6dAmHsNAHSC01\",\"messageID\":\"msg_26f21430e001G9nm3niE9Vkq4U\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "plugin_kills_process",
+      "ran": false,
+      "exit": 1,
+      "hooks": [
+        "execute.before",
+        "setup"
+      ],
+      "tool_result": null,
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "cP6lYP8SMc7A\",\"sessionID\":\"ses_d90deb9d0ffeGa9fCmxkuw0Awv\",\"messageID\":\"msg_26f2148a10018Jq9rTBj9e1Tm6\",\"type\":\"step-start\"}}\n{\"type\":\"error\",\"timestamp\":1797160782026,\"sessionID\":\"ses_d90deb9d0ffeGa9fCmxkuw0Awv\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\"}}\n"
+    },
+    {
+      "case": "deny",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"permission.rejected\\\",\\\"message\\\":\\\"rootsh probe: deny\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160783439,\"end\":1797160783441}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160783444,\"sessionID\":\"ses_d90deb451ffeG6TWdw3J7KpJJn\",\"part\":{\"id\":\"prt_26f214e54001Kod4oANJkjAWuD\",\"sessionID\":\"ses_d90deb451ffeG6TWdw3J7KpJJn\",\"messageID\":\"msg_26f214e3a001LUITwinxMezS38\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "ask_auto",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"(no output)\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160784965,\"end\":1797160784968}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160784970,\"sessionID\":\"ses_d90deaeabffeuQvboNAq4bluom\",\"part\":{\"id\":\"prt_26f21544a0018mwPY1Hwr7HadC\",\"sessionID\":\"ses_d90deaeabffeuQvboNAq4bluom\",\"messageID\":\"msg_26f215431001sCVaB2TSm5a8tr\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "ask_no_auto",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"permission.rejected\\\",\\\"message\\\":\\\"This non-interactive run cannot ask the user for permission, so the request was rejected. Continue without this action.\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":\"ses_d90dea8beffedHbRDmjII0jm3z\",\"part\":{\"id\":\"prt_26f2159ec001hLssvnBDRooeHB\",\"sessionID\":\"ses_d90dea8beffedHbRDmjII0jm3z\",\"messageID\":\"msg_26f2159d1001gz2nwv9CYoKutV\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n\u001b[93m\u001b[1m! \u001b[0mpermission requested: shell (touch <case>/work/marker); auto-rejecting\n"
+    },
+    {
+      "case": "execute_fetch",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"200\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160787895,\"end\":1797160787898}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160787902,\"sessionID\":\"ses_d90dea305ffeDXV1kroC1YUaXv\",\"part\":{\"id\":\"prt_26f215fbe001756VQamNuq2pBz\",\"sessionID\":\"ses_d90dea305ffeDXV1kroC1YUaXv\",\"messageID\":\"msg_26f215fa8001CDfEUZmYrWPPgM\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "execute_fetch_throw",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"unknown\\\",\\\"message\\\":\\\"rootsh probe: throw\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160789367,\"end\":1797160789371}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160789375,\"sessionID\":\"ses_d90de9d45ffe5mS0ObjtCcqwGG\",\"part\":{\"id\":\"prt_26f21657f001pnWU9wcdk0Z68j\",\"sessionID\":\"ses_d90de9d45ffe5mS0ObjtCcqwGG\",\"messageID\":\"msg_26f216566001aIkYDsXeV0AiWa\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "execute_fetch_no_auto",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"200\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160790869,\"end\":1797160790873}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160790876,\"sessionID\":\"ses_d90de976fffeq9j1fq3qiuTcBw\",\"part\":{\"id\":\"prt_26f216b5c001KDw3ZQAshw5m6h\",\"sessionID\":\"ses_d90de976fffeq9j1fq3qiuTcBw\",\"messageID\":\"msg_26f216b48001qCI2WqkAk585Xh\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "execute_fetch_vendor_deny",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "setup"
+      ],
+      "tool_result": "\"Error: Permission denied: webfetch\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "skill",
+        "subagent",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160792429,\"end\":1797160792431}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160792434,\"sessionID\":\"ses_d90de9178ffejiwcN5jZRFVwZ6\",\"part\":{\"id\":\"prt_26f217172001HVHnbpiVBSWq2X\",\"sessionID\":\"ses_d90de9178ffejiwcN5jZRFVwZ6\",\"messageID\":\"msg_26f2171540011DCMABFRzGRJ4K\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "vendor_rule_deny",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "setup"
+      ],
+      "tool_result": null,
+      "offered": [],
+      "tail": "\":{\"start\":1797160793983,\"end\":1797160793985}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160793991,\"sessionID\":\"ses_d90de8b6fffefJf8a06sI3pOFk\",\"part\":{\"id\":\"prt_26f2177870016niFjGBXu66bYL\",\"sessionID\":\"ses_d90de8b6fffefJf8a06sI3pOFk\",\"messageID\":\"msg_26f217759001Nlw4muehxGxoFW\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "vendor_rule_ask_auto",
+      "ran": true,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"(no output)\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":{\"start\":1797160795632,\"end\":1797160795636}}}\n{\"type\":\"step_finish\",\"timestamp\":1797160795639,\"sessionID\":\"ses_d90de8568ffeBsanRioc1mRCgQ\",\"part\":{\"id\":\"prt_26f217df7001dXe4VK4Pw2NDSZ\",\"sessionID\":\"ses_d90de8568ffeBsanRioc1mRCgQ\",\"messageID\":\"msg_26f217dde001hl1FvYLnhoqA8p\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n"
+    },
+    {
+      "case": "vendor_rule_ask_no_auto",
+      "ran": false,
+      "exit": 0,
+      "hooks": [
+        "execute.before",
+        "permission.evaluate",
+        "setup"
+      ],
+      "tool_result": "\"{\\\"error\\\":{\\\"type\\\":\\\"permission.rejected\\\",\\\"message\\\":\\\"This non-interactive run cannot ask the user for permission, so the request was rejected. Continue without this action.\\\"},\\\"content\\\":[]}\"",
+      "offered": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "tail": "\":\"ses_d90de7ee4ffe6RFhFvRPGbrqQI\",\"part\":{\"id\":\"prt_26f21845e001czJqdMIKoZQEdA\",\"sessionID\":\"ses_d90de7ee4ffe6RFhFvRPGbrqQI\",\"messageID\":\"msg_26f21844b001Bn6D27GmIIfwSI\",\"type\":\"step-finish\",\"reason\":\"stop\",\"cost\":0,\"tokens\":{\"input\":0,\"output\":0,\"reasoning\":0,\"cache\":{\"read\":0,\"write\":0}}}}\n\u001b[93m\u001b[1m! \u001b[0mpermission requested: shell (touch <case>/work/marker); auto-rejecting\n"
+    }
+  ]
+}
